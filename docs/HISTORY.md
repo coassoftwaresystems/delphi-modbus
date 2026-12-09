@@ -1,5 +1,5 @@
-Version 2.0.0
-=================================
+Version 2.0.0 - December 9, 2026
+================================
 - Added support for Delphi 13 Florence.
 - Added new Modbus client function:
   - 22 (0x16): Mask Write Register.
